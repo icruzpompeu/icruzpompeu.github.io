@@ -1,0 +1,130 @@
+<h1>Bloquejant la Malària: Estudi d'inhibició molecular amb Cissampelos pareira.</h1>
+
+<h2>1. El problema: La malària i la seva fisiopatologia</h2>
+<p>La malària o paludisme és una malaltia infecciosa greu causada per paràsits del
+gènere Plasmodium, l'espècie més perillosa és la Plasmodium falciparum i és
+responsable de més del 90% de les morts mundials per aquesta malaltia. Aquest paràsit
+es tranmet als humans a través de la picada de la femella del mosquit Anopheles
+(l’origen dels primers va ser a l’Àfrica subsahariana, i apareguda fa uns 120 – 150 milions
+d’anys).
+Quan el paràsit ja està dins del cos humà, aquest segueix un procés destructiu que
+consisteix en dues fases:
+I. Fase hepàtica: Els esporozoïts inoculats pel mosquit viatgen per torrents sanguini
+fins arribar al fetge, on on envaeix per complert les cèl·lules hepàtiques (cèl·lules per les
+quals està format el fetge) i maduren fins a convertir-se en merozoïts (cèl·lules filles dels
+esporozoïts.
+II. Fase sanguínia (simptomàtica): En aquesta fase, els merozoïts ja surten del
+fetge i comencen a envair els glòbuls vermells, on es multipliquen ràpidament de manera
+totalment asexual fins a trencar-los. Aquesta destrucció massiva de glòbuls vermells
+allibera toxines i provoca les febres altes, anèmia greu i fallades multiorgàniques
+característiques de la malaria.
+*Problemes amb les resistències: Tot i que existeixen remeis i tractament com la
+cloroquina, la sulfadoxina-primetamina o les teràpies amb artemisinina, els paràsits a poc
+a poc han anant desenvolupant resistència a quests tractaments / fàrmacs, això obliga als
+científics a buscar noves molècules capaces de frenar-lo.</p>
+<h2>2. Com podriem solucionar aquest problema?</h2>
+<p>Per poder aconseguir parar la malària, la bioinformàtica busca compostos natural com les
+plantes medicinals que puguin bloquejar les proteïnes vitals del paràsit (les proteïnes
+diana del paràsit), seguint el model clàssic de: Pany i Clau.
+  
+Proteïna diana de la malària (pany): Dihidrofolat reductosa (PfDHFR)
+La (PfDHFR) és un enzim diana essencial del paràsit Plasmodium Falcipatum, la seva
+funció és produir les «peces» bàsiques que el paràsit necessita per a poder construir el
+seu propi ADN i així poder multiplicar-se dins dels glòbuls vermells, si aconseguim aturar
+aquesta proteïna, el paràsit deixa de dividir-se i la infecció s’atura.
+La planta medicinal (clau): Cissampelos pareira
+  
+La Cissampelos pareira és una planta utilitzada tradicionalment en la medicina aiurvèdica
+(sistema tradicional de salut nascut a l’Índia fa més de 5.000 anys, aquest nom significa
+«La ciència de la vida») per tractar les febres de la malària. A diferència de la diana del
+paràsit (que és una proteïna), aquesta planta no utilitza proteïnes per atacar la malaltia,
+sinó que molècules químiques petites (metabòlits[molècula petitita] secundaris com
+flavonoides i alcaloides) que s’uneixen dins del centre actiu de la PfDHFR:
+  
+○ Quercetina-3-O-soforòsid (Q3S): És una flavonoide present a les fulles de la
+planta, destaca per la seva gran capacitat d’unió a múltiples proteïnes vitals del paràsit.
+  
+○ Hayatinina (PubChem CID 442154): És una alcaloide present a l’arrel de la planta
+que també s’uneix al lloc actiu de la PfDHFR i n’inhibeix l’activitat in vitro.</p>
+
+<h2>3. Procediment: Com funciona el ‘Docking Molecular’?</h2>
+
+<p>El Docking moleclar (acomplament molecular) és una simulació per ordinador (in
+silicon) que permet predir quina posició, orientació i forma adopta una molècula petita per
+encaixar de la manera més estable possible dins d’una proteïna. És com provar milers de
+maneres de girar una peça d’un trencaclosques en 3D fins a trobar el punt on encaixa a la
+perfecció.
+  
+Aquest procés segueix 4 etapes principals:
+  
+I. Preparació i neteja en 3D: Primer que tot, descarreguem l’estructura
+tridimensional real de la proteïna des de la base de dades PDB (Protein Data Bank) i les
+netejem (amb programes com ChimeraX), eliminant les molècules d’aigua o elements
+sobrants que puguin interferir en el càlcul.
+  
+II. Acotem una zona de cerca: Com que la proteïna PfDHFR és gegant en
+comparació amb la molècula de la planta, acotem una zona en 3D just al voltant del forat
+o ha d’encaixar la molècula. D’aquesta manera, li indiquem a l’ordinador la zona exacta on
+s’ha de concentrar.
+  
+III. Càlcul energètic: Un algoritme de simulació prova milers de posicions diferent i
+calcula l’energia d’unió de cadascuna en kcal/mol. Per fer-ho, suma totes les forces
+d’atracció favorables com: l’efecte imant entre càrregues elèctriques, la formació de ponts
+d’hidrogen o el bon encaix físic entre superfícies. I després es resten les penalitzacions
+com: xocs entre àtoms o l’esforç que fa la molècula per doblegar-se. Com més negatiu és
+en número final, més energia s’allibera en unir-se i més fort i estable queda atrapada la
+molècula dins de la proteïna.
+  
+IV. Validació visual: Finalment, s’inspecciona visualment la millor posició trobada per
+comprovar que no hi ha xocs entre àtoms i que s’estableix enllaços químics reals i
+estables (com ponts d’hidrogen) amb els aminoàcids clau de la proteïna.</p>
+  
+<h2>4. Resultats: La força d’unió entre la PfDHFR i la planta</h2>
+
+<p>Les simulacions amb la molècula Quercetina-3-O-soforòsid (Q3S) de la planta Cissa
+pelos pareira demostren una unió extraordinàriament forta amb l’enzim PfDHFR de la
+malària. L’energia d’acoblament arriba als -11,62 kcal/mol, un valor molt negatiu que ens
+indica una atracció molt superior a la d’altres fàrmacs antimalàrics. A més, en calcular
+l’energia lliure d’unió en un entorn que s’assembla a l’aigua al del cos humà, els resultat
+puja fins als -53,11 kcal/mol, això ens confirma que aquesta unió és molt difícil de trencar.
+
+Durant aquest procés, la molècula Q3S entra fins al fons de la cavitat de la PfDHFR i
+s'ancora mitjançant enllaços químics ferms a set aminoàcids vitals de la proteïna (Lys 49,
+Asp 54, Met 55, Phe 58, Ser 108, Arg 122 i Tyr 170). En quedar-se enganxada a tots
+aquests punts, actua com un ‘tap’ físic que inhabilita la fabricació d’encims. Això impedeix
+que el paràsit fabriqui el seu ADN, frena la seva reproducció dins la sang i atura l'avenç de
+la malaltia.
+
+Les dades científiques sobre la Hayatinina (un alcaloide present a l'arrel de la
+Cissampelos pareira amb identificador PubChem CID 442154) confirmen que té una
+capacitat molt alta per frenar la malària. Tot i que els càlculs teòrics en kcal/mol d'aquest
+estudi es van centrar en els flavonoides de les fulles, les proves reals de laboratori (in
+vitro) demostren que la Hayatinina s'uneix directament al centre actiu de la proteïna
+PfDHFR (estructura 1J3I) i en bloqueja el funcionament.</p>
+
+<h2>5. Conculusio del projecte</h2>
+
+<p>Aquest estudi demostra per què el suc de les fulles de Cissampelos pareira s’ha utilitzat
+durant segles contra la malària: les seves molècules encaixen físicament i bloquegen
+enzims vitals del paràsit com la PfDHFR.
+
+Tot i que aquest compostos naturals són candidats perfectes per crear nous medicaments
+contra la malària resistent, prendre la planta en infusió no cura la malaltia ni assegura la
+dosis adequada; sempre cal tractament mèdic amb fàrmacs aprovats o nou en procès de
+prova.</p>
+
+  <h2>- Referències bibliogràfiques (Estil APA 7a edició)</h2>
+
+<p>Coll, P. (2010). Malalties infeccioses emergents i reemergents. Dins M. Foz i Sala i F.
+Gonzalez i Sastre (Cur.), Malalties emergents (pp. 33–66). Institut d'Estudis Catalans.
+
+National Center for Biotechnology Information. (s. d.). PubChem compound summary for
+CID 442154, Hayatinine. PubChem. https://pubchem.ncbi.nlm.nih.gov/compound/442154
+
+RCSB Protein Data Bank. (s. d.). Estructures tridimensionals de la dihidrofolat reductasa
+de Plasmodium falciparum (PDB ID: 1J3I; 3QGT). https://www.rcsb.org
+
+Suresh, P. S., Kesarwani, V., Kumari, S., Shankar, R., i Sharma, U. (2023). Flavonoids
+from aerial parts of Cissampelos pareira L. as antimalarial agents: Computational
+validation of ethnopharmacological relevance. South African Journal of Botany, 163, 10–
+19. https://doi.org/10.1016/j.sajb.2023.10.017</p>
